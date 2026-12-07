@@ -129,6 +129,9 @@ window.LEX_I18N = {
     "team.p3.name": "Ивица Максимоски",
     "team.p3.role": "Адвокат",
     "team.p3.area": "Трговско право · Осигурување · Договори · Право на конкуренција",
+    "team.p1.langs": "Јазици: македонски, англиски, српски, хрватски, бугарски, германски",
+    "team.p2.langs": "Јазици: македонски, англиски, српски, хрватски",
+    "team.p3.langs": "Јазици: македонски, англиски, српски, хрватски",
 
     "art.photo": "Фото",
 
@@ -337,6 +340,9 @@ window.LEX_I18N = {
     "team.p3.name": "Ivica Maksimoski",
     "team.p3.role": "Attorney",
     "team.p3.area": "Commercial law · Insurance · Contracts · Competition law",
+    "team.p1.langs": "Languages: Macedonian, English, Serbian, Croatian, Bulgarian, German",
+    "team.p2.langs": "Languages: Macedonian, English, Serbian, Croatian",
+    "team.p3.langs": "Languages: Macedonian, English, Serbian, Croatian",
 
     "art.photo": "Photo",
 
@@ -545,6 +551,9 @@ window.LEX_I18N = {
     "team.p3.name": "Ivica Maksimoski",
     "team.p3.role": "Avokat",
     "team.p3.area": "E drejta tregtare · Sigurimet · Kontratat · E drejta e konkurrencës",
+    "team.p1.langs": "Gjuhët: maqedonisht, anglisht, serbisht, kroatisht, bullgarisht, gjermanisht",
+    "team.p2.langs": "Gjuhët: maqedonisht, anglisht, serbisht, kroatisht",
+    "team.p3.langs": "Gjuhët: maqedonisht, anglisht, serbisht, kroatisht",
 
     "art.photo": "Foto",
 
