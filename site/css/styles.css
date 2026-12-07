@@ -683,3 +683,16 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 .chat__btn--viber { background: #7360F2; }
 @media (max-width: 560px) { .chat { right: 14px; bottom: 14px; gap: 10px; } .chat__btn { width: 48px; height: 48px; } .chat__btn svg { width: 26px; height: 26px; } }
 @media print { .chat { display: none; } }
+
+/* Questions and answers on area pages (R11) */
+.faq { margin-top: clamp(40px, 6vw, 64px); max-width: 720px; }
+.faq__title { font-size: clamp(24px, 3vw, 32px); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 16px; }
+.faq__item { border-top: 1px solid var(--line); }
+.faq__item:last-of-type { border-bottom: 1px solid var(--line); }
+.faq__item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 18px 0; font-weight: 600; font-size: 17px; line-height: 1.4; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; flex-shrink: 0; font-size: 22px; line-height: 1; color: var(--accent); transition: transform .2s; }
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__item summary:hover { color: var(--accent); }
+.faq__item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.faq__item p { margin: 0 0 18px; color: var(--muted); line-height: 1.65; }
