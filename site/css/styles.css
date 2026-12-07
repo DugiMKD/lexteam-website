@@ -670,3 +670,16 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 .footer__by { font-size: 13px; color: rgba(255, 255, 255, .55); }
 .footer__by a { color: rgba(255, 255, 255, .8); text-decoration: none; border-bottom: 1px solid rgba(45, 212, 175, .5); }
 .footer__by a:hover { color: var(--accent-bright); }
+
+/* ---------- WhatsApp / Viber buttons (plain links: no scripts, no cookies) ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.chat { position: fixed; right: 20px; bottom: 20px; z-index: 55; display: flex; flex-direction: column; gap: 12px; }
+.notice:not([hidden]) ~ .chat { display: none; }
+.chat__btn { width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; box-shadow: 0 6px 18px rgba(10, 15, 26, .22); transition: transform .15s var(--ease), box-shadow .15s var(--ease); }
+.chat__btn svg { width: 28px; height: 28px; }
+.chat__btn:hover, .chat__btn:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(10, 15, 26, .3); }
+.chat__btn:focus-visible { outline: 3px solid var(--accent-bright); outline-offset: 3px; }
+.chat__btn--wa { background: #1FA855; }
+.chat__btn--viber { background: #7360F2; }
+@media (max-width: 560px) { .chat { right: 14px; bottom: 14px; gap: 10px; } .chat__btn { width: 48px; height: 48px; } .chat__btn svg { width: 26px; height: 26px; } }
+@media print { .chat { display: none; } }
