@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lexteam.mk/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/?lang=en"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://lexteam.mk/oblasti/rabotni-odnosi.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/oblasti/rabotni-odnosi.html?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/oblasti/rabotni-odnosi.html?lang=en"/>
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://lexteam.mk/oblasti/semejno-i-nasledno-pravo.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/oblasti/semejno-i-nasledno-pravo.html?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/oblasti/semejno-i-nasledno-pravo.html?lang=en"/>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://lexteam.mk/oblasti/krivichno-pravo.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/oblasti/krivichno-pravo.html?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/oblasti/krivichno-pravo.html?lang=en"/>
@@ -111,7 +111,7 @@
   </url>
   <url>
     <loc>https://lexteam.mk/oblasti/imotno-pravo.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/oblasti/imotno-pravo.html?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/oblasti/imotno-pravo.html?lang=en"/>
@@ -129,7 +129,7 @@
   </url>
   <url>
     <loc>https://lexteam.mk/oblasti/osiguruvanje.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/oblasti/osiguruvanje.html?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/oblasti/osiguruvanje.html?lang=en"/>
@@ -147,7 +147,7 @@
   </url>
   <url>
     <loc>https://lexteam.mk/oblasti/stranci-i-prestoj.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/oblasti/stranci-i-prestoj.html?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/oblasti/stranci-i-prestoj.html?lang=en"/>
@@ -165,12 +165,62 @@
   </url>
   <url>
     <loc>https://lexteam.mk/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/blog/?lang=mk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/blog/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="sq" href="https://lexteam.mk/blog/?lang=sq"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lexteam.mk/blog/"/>
+  </url>
+  <url>
+    <loc>https://lexteam.mk/blog/kupuvanje-nedviznost-stranci.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/blog/kupuvanje-nedviznost-stranci.html?lang=mk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/blog/kupuvanje-nedviznost-stranci.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://lexteam.mk/blog/kupuvanje-nedviznost-stranci.html?lang=sq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexteam.mk/blog/kupuvanje-nedviznost-stranci.html"/>
+    <image:image><image:loc>https://lexteam.mk/assets/img/kupuvanje-nedviznost-stranci-ilustracija.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lexteam.mk/blog/nasledstvo-dijaspora.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/blog/nasledstvo-dijaspora.html?lang=mk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/blog/nasledstvo-dijaspora.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://lexteam.mk/blog/nasledstvo-dijaspora.html?lang=sq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexteam.mk/blog/nasledstvo-dijaspora.html"/>
+    <image:image><image:loc>https://lexteam.mk/assets/img/nasledstvo-dijaspora-ilustracija.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lexteam.mk/blog/otkaz-od-rabota-prava.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/blog/otkaz-od-rabota-prava.html?lang=mk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/blog/otkaz-od-rabota-prava.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://lexteam.mk/blog/otkaz-od-rabota-prava.html?lang=sq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexteam.mk/blog/otkaz-od-rabota-prava.html"/>
+    <image:image><image:loc>https://lexteam.mk/assets/img/otkaz-od-rabota-prava-ilustracija.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lexteam.mk/blog/priveden-vo-makedonija-prava.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/blog/priveden-vo-makedonija-prava.html?lang=mk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/blog/priveden-vo-makedonija-prava.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://lexteam.mk/blog/priveden-vo-makedonija-prava.html?lang=sq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexteam.mk/blog/priveden-vo-makedonija-prava.html"/>
+    <image:image><image:loc>https://lexteam.mk/assets/img/priveden-vo-makedonija-prava-ilustracija.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lexteam.mk/blog/soobrakjajna-nezgoda-nadomest.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://lexteam.mk/blog/soobrakjajna-nezgoda-nadomest.html?lang=mk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lexteam.mk/blog/soobrakjajna-nezgoda-nadomest.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://lexteam.mk/blog/soobrakjajna-nezgoda-nadomest.html?lang=sq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lexteam.mk/blog/soobrakjajna-nezgoda-nadomest.html"/>
+    <image:image><image:loc>https://lexteam.mk/assets/img/soobrakjajna-nezgoda-nadomest-ilustracija.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lexteam.mk/blog/navreda-i-kleveta-vo-makedonskiot-praven-sistem.html</loc>
