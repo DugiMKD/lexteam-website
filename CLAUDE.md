@@ -22,6 +22,7 @@ When you change `site/css/styles.css`, `site/js/main.js` or `site/js/i18n.js`, u
 5. **Blog posts**: the goal is that readers contact LexTeam, not do procedures themselves. Never write "you can do it yourself". End every post with the contact call (form, +389 75 851 918, info@lexteam.mk); the disclaimer comes from `blog.disclaimer`.
 6. **Every blog post has its own topic illustration** in the site's flat style (green brand colours: #127B65 background, #0A0F1A ink, #2DD4AF accent), saved as `assets/img/<slug>-ilustracija.webp` (1400x788), `-sm.webp` (720x405) and `-og.jpg` (1200x630). The same illustration in blue goes on breshkovski-law.mk.
 7. A new post must also be added to: `blog/index.html` (feature + cards), `index.html` (3 latest), the area page's "Поврзани водичи", `sitemap.xml`, `blog/feed.xml`, `llms.txt`, and the previous post's pager.
+8. **Spacing above headings in posts (Ivan, 08.12.2026, both sites):** keep the space between a paragraph and the next heading small, about 40 px on desktop (here `.prose h2 { margin-top: 1.3em }`, on breshkovski-law.mk `.cbd-prose h2{margin:1.2em 0 .5em;padding-top:0}`). Never add extra margin or padding above headings.
 
 ## Blog posts: Ivan's rules (23.11.2026, apply on every computer and in every session)
 - **Only when Ivan asks.** Never create scheduled or automatic tasks that write blog posts. The only scheduled task he wants is the weekly reminder for Google and Bing indexing (Sunday 21:00); create no other recurring tasks without his explicit order.
