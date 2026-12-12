@@ -1,0 +1,11 @@
+// Cloudflare Workers (static site). The build command `node tools/build-lang.js`
+// writes dist/, which Cloudflare serves as static files.
+{
+  "name": "lexteam",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
