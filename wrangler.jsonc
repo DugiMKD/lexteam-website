@@ -1,11 +1,14 @@
 // Cloudflare Workers (static site). The build command `node tools/build-lang.js`
-// writes dist/, which Cloudflare serves as static files.
+// writes dist/, which Cloudflare serves as static files; worker.js handles
+// folder URLs (/en/), old URLs without .html and the 404 page.
 {
   "name": "lexteam",
   "compatibility_date": "2026-10-01",
+  "main": "worker.js",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none"
   }
 }
