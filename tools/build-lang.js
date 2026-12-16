@@ -190,10 +190,13 @@ function buildPage(src, rel, lang, sole) {
 
   // canonical, hreflang, og
   const self = pageUrl(rel, lang);
-  const canon = indexable ? self : pageUrl(rel, home);
+  // data-canonical-<lang> on <body>: the original of this text is on another site
+  // (breshkovski-law.mk, Ivan 16.12.2026); point Google there, no hreflang here
+  const ext = attr(body, "data-canonical-" + lang);
+  const canon = ext || (indexable ? self : pageUrl(rel, home));
   h = h.replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + canon + '">');
   h = h.replace(/\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, "");
-  const alts = sole ? "" : LANGS.map((l) => '\n  <link rel="alternate" hreflang="' + l + '" href="' + pageUrl(rel, l) + '">').join("") +
+  const alts = sole || ext ? "" : LANGS.map((l) => '\n  <link rel="alternate" hreflang="' + l + '" href="' + pageUrl(rel, l) + '">').join("") +
     '\n  <link rel="alternate" hreflang="x-default" href="' + pageUrl(rel, "mk") + '">';
   h = h.replace(/(<link rel="canonical" href="[^"]*">)/, "$1" + alts);
   if (!indexable) h = h.replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="noindex, follow">');
@@ -225,6 +228,7 @@ function buildSitemap(pages) {
     const info = pages[rel];
     const clean = u.replace(/\s*<xhtml:link [^>]*\/>/g, "").replace(/\n?$/, "\n");
     if (!info) { out.push(clean); return; }
+    if (info.ext) return; // original is on another site
     LANGS.forEach((l) => {
       if (info.sole && l !== info.home) return;
       let x = clean.replace(/<loc>[^<]*<\/loc>/, "<loc>" + pageUrl(rel, l) + "</loc>");
@@ -259,7 +263,7 @@ files.forEach((rel) => {
   let sole = soleLanguage(src);
   // English or Albanian version still mostly in Macedonian: only the Macedonian page is indexed
   if (!sole && ["en", "sq"].some((l) => cyrillicShare(buildPage(src, rel, l, null)) > 0.3)) sole = "mk";
-  pages[rel] = { sole, home: sole === "en" ? "en" : "mk" };
+  pages[rel] = { sole, home: sole === "en" ? "en" : "mk", ext: /<body\b[^>]*\sdata-canonical-mk="/.test(src) };
   LANGS.forEach((lang) => {
     const to = path.join(OUT, PREFIX[lang], rel);
     fs.mkdirSync(path.dirname(to), { recursive: true });
