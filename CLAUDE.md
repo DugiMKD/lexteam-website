@@ -10,7 +10,8 @@ Owner: Ivan Breshkovski. Talk to him in **Macedonian**, plainly. He is a lawyer,
 3. Run `node tools/build-lang.js`, serve `dist/` (`python3 -m http.server -d dist 8765`) and check the changed pages in all three languages (`/`, `/en/`, `/sq/`) and at phone width (no horizontal scroll). Never edit `dist/`; edit `site/`.
 4. Show Ivan what changes; publish only after he says **„објави“**.
 5. Commit and push to `main`. **Cloudflare Workers Builds is linked to this repository: every push to `main` publishes the site automatically** (build `node tools/build-lang.js`, deploy `npx wrangler deploy`; production branch must stay `main`). The build result appears as a check run on the commit in GitHub (`gh api repos/DugiMKD/lexteam-website/commits/<sha>/check-runs`). Do not deploy by hand. For a preview before „објави“, show local screenshots (`npx wrangler dev` serves `dist/` exactly as Cloudflare does).
-6. Write a line in the changelog of the Drive guide.
+6. After the build succeeds, tell Bing about the changed pages: `tools/indexnow.sh <URLs in all three languages>` (IndexNow; needs `api.indexnow.org`, allowed in the environment since 16.12.2026). Google has no such ping; it reads `sitemap.xml`.
+7. Write a line in the changelog of the Drive guide.
 
 When you change `site/css/styles.css`, `site/js/main.js` or `site/js/i18n.js`, update the `?v=` version in every HTML file that links them (CSS and JS are cached for 7 days).
 
